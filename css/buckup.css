@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: "JetBrains Mono", monospace;
+    background: #0b0f14;
+    color: #cdd9e5;
+}
+
+a {
+    color: #5eead4;
+    text-decoration: none;
+}
+
+header {
+    padding: 2rem;
+    border-bottom: 1px solid #1f2933;
+}
+
+header h1::before {
+    content: "$ ";
+    color: #22c55e;
+}
+
+nav a {
+    margin-right: 1rem;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 2rem;
+}
+
+.post {
+    padding: 1rem;
+    border-left: 3px solid #22c55e;
+    margin-bottom: 1.5rem;
+}
+
+.tag {
+    background: #111827;
+    color: #22c55e;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.75rem;
+    margin-right: 0.4rem;
+}
+
+pre {
+    background: #020617;
+    padding: 1rem;
+    overflow-x: auto;
+    border: 1px solid #1f2933;
+}
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: #8b949e;
+    border-top: 1px solid #30363d;
+}

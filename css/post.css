@@ -1,0 +1,207 @@
+#post-content {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #0b0f14;
+    border: 1px solid #1f2933;
+    border-radius: 4px;
+}
+
+.post-container {
+    background: #0b0f14;
+    border-left: 3px solid #22c55e;
+    padding: 2rem;
+}
+
+/* Headings */
+.post-container h1 {
+    color: #5eead4;
+    font-size: 2.2rem;
+    margin: 0 0 1rem 0;
+    border-bottom: 1px solid #1f2933;
+    padding-bottom: 0.5rem;
+}
+
+.post-container h2 {
+    color: #5eead4;
+    font-size: 1.8rem;
+    margin: 2rem 0 1rem 0;
+    border-bottom: 1px solid #1f2933;
+    padding-bottom: 0.5rem;
+}
+
+.post-container h3 {
+    color: #5eead4;
+    font-size: 1.3rem;
+    margin: 1.5rem 0 0.5rem 0;
+}
+
+/* Paragraphs & Text */
+.post-container p {
+    color: #94a3b8;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+.post-container strong {
+    color: #e2e8f0;
+    font-weight: bold;
+}
+
+.post-container em {
+    color: #cbd5e1;
+    font-style: italic;
+}
+
+/* Code */
+.post-container code {
+    background: #1e293b;
+    color: #a8e6da;
+    padding: 0.2rem 0.4rem;
+    border-radius: 3px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.9rem;
+    border: 1px solid #334155;
+}
+
+.post-container pre {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 4px;
+    padding: 1rem;
+    overflow-x: auto;
+    margin: 1rem 0;
+}
+
+.post-container pre code {
+    background: none;
+    padding: 0;
+    color: #a8e6da;
+    border: none;
+    font-size: 0.85rem;
+}
+
+/* Lists */
+.post-container ul,
+.post-container ol {
+    margin: 1rem 0;
+    padding-left: 2rem;
+}
+
+.post-container li {
+    color: #94a3b8;
+    margin-bottom: 0.5rem;
+}
+
+.post-container ul li:before {
+    content: "▸ ";
+    color: #22c55e;
+    margin-right: 0.5rem;
+}
+
+/* Blockquote */
+.post-container blockquote {
+    border-left: 3px solid #22c55e;
+    padding-left: 1rem;
+    margin-left: 0;
+    color: #64748b;
+    font-style: italic;
+    background: #1e293b;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+/* Tables */
+.post-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    border: 1px solid #334155;
+}
+
+.post-container th,
+.post-container td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #334155;
+    color: #94a3b8;
+}
+
+.post-container th {
+    background-color: #1e293b;
+    color: #5eead4;
+    font-weight: bold;
+    border-bottom: 2px solid #22c55e;
+}
+
+.post-container tr:hover {
+    background-color: #1a1f2e;
+}
+
+/* Links */
+.post-container a {
+    color: #5eead4;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    border-bottom: 1px solid transparent;
+}
+
+.post-container a:hover {
+    color: #22c55e;
+    border-bottom-color: #22c55e;
+}
+
+/* Post metadata */
+.post-meta {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #334155;
+}
+
+.post-meta strong {
+    color: #94a3b8;
+}
+
+.post-tags {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.post-tags .tag {
+    background: #1e293b;
+    color: #22c55e;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.75rem;
+    border: 1px solid #334155;
+    border-radius: 3px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .post-container {
+        padding: 1.5rem;
+    }
+
+    .post-container h1 {
+        font-size: 1.8rem;
+    }
+
+    .post-container h2 {
+        font-size: 1.4rem;
+    }
+
+    .post-container pre {
+        font-size: 0.8rem;
+        overflow-x: auto;
+        padding: 0.75rem;
+    }
+
+    .post-container pre code {
+        font-size: 0.75rem;
+    }
+}
